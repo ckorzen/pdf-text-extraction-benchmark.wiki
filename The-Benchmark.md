@@ -1,1 +1,0 @@
-Details about the Benchmark are coming soon. Stay tuned.
