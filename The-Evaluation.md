@@ -1,1 +1,0 @@
-Details about the Evaluation are coming soon. Stay tuned.
